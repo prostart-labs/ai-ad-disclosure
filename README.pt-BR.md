@@ -28,9 +28,9 @@ Se você anuncia nos EUA com imagem, vídeo, voz ou avatar feito por IA, pelo me
 | | Pensilvânia | Nova York | Califórnia |
 |---|---|---|---|
 | Vale desde | 21/12/2026 | 09/06/2026 | 01/01/2027 |
-| O que aciona | Imagem, vídeo ou áudio feito ou bem modificado por IA que dê impressão falsa sobre o produto (anúncio só de texto está fora) | Pessoa gerada por IA ("ator sintético") em anúncio visual, quando você sabe que ela está lá | Anúncio que destaca um ator gerado por IA, incluindo voz |
+| O que aciona | Imagem, vídeo ou áudio feito ou bem modificado por IA que dê impressão falsa sobre o produto, quando o anunciante age de propósito, com imprudência grave ou de forma deliberada (anúncio só de texto está fora) | Pessoa gerada por IA ("ator sintético") em anúncio visual, quando você sabe que ela está lá | Anúncio que destaca um ator gerado por IA, incluindo voz |
 | O que fazer | Dizer que o anúncio tem conteúdo "modificado ou gerado por inteligência artificial", na primeira vez que ele aparece, no mesmo formato | Avisar de forma visível | Avisar de forma clara e visível |
-| Multa máxima | Até US$ 3.000 por violação | US$ 1.000, depois US$ 5.000 | Até US$ 2.500 por violação |
+| Multa máxima | Multa civil de até US$ 3.000 (o texto não diz "por violação") | US$ 1.000, depois US$ 5.000 | A lei não fixa valor; vale a lei californiana de propaganda falsa e de concorrência desleal |
 
 ## Começando
 

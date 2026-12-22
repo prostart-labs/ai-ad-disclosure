@@ -28,9 +28,9 @@ If you run ads in the US with AI images, AI video, AI voices or AI avatars, at l
 | | Pennsylvania | New York | California |
 |---|---|---|---|
 | In force | Dec 21, 2026 | Jun 9, 2026 | Jan 1, 2027 |
-| What triggers it | AI-made or significantly AI-modified image, video or audio that creates a false impression about the product (text-only ads are exempt) | An AI-generated human ("synthetic performer") in a visual ad, when you know it is there | An ad that prominently features an AI-generated performer, including voices |
+| What triggers it | AI-made or significantly AI-modified image, video or audio that creates a false impression about the product, when the advertiser acts knowingly, recklessly or willfully (text-only ads are exempt) | An AI-generated human ("synthetic performer") in a visual ad, when you know it is there | An ad that prominently features an AI-generated performer, including voices |
 | What you must do | Say the ad contains content "modified or generated using artificial intelligence", the first time it appears, in the same medium | Disclose it conspicuously | Disclose it clearly and conspicuously |
-| Max penalty | Up to $3,000 per violation | $1,000, then $5,000 | Up to $2,500 per violation |
+| Max penalty | Civil fine up to $3,000 (the text does not say "per violation") | $1,000, then $5,000 | No amount in the law; enforced under California's false-advertising and unfair-competition laws |
 
 Details and sources are in [`laws/`](laws/).
 
